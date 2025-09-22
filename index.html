@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>नवरात्रि की हार्दिक शुभकामनाएं</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&display=swap');
+
+        body {
+            font-family: 'Tiro Devanagari Hindi', serif;
+            text-align: center;
+            background: linear-gradient(135deg, #ffc371, #ff5f6d);
+            padding: 20px 10px;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Ad Container Styling */
+        .ad-container {
+            width: 100%;
+            max-width: 480px; /* Common mobile ad width */
+            min-height: 60px; /* Common mobile banner height */
+            margin: 15px auto;
+            background-color: #ffffff4d;
+           
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            color: #4c2a0a;
+            border-radius: 10px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 20px auto;
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border: 2px solid #FF9933;
+            position: relative;
+            z-index: 10;
+        }
+
+        img.main-gif {
+            max-width: 80%;
+            height: auto;
+            border-radius: 15px;
+            border: 3px solid #800000;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #800000;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        p {
+            color: #4c2a0a;
+            font-size: 1.2em;
+        }
+
+        input[type="text"] {
+            width: calc(100% - 24px);
+            padding: 12px;
+            margin: 20px 0;
+            border: 2px solid #FF9933;
+            border-radius: 10px;
+            font-size: 1em;
+            font-family: 'Tiro Devanagari Hindi', serif;
+        }
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #800000;
+        }
+
+        button {
+            background-color: #FF9933;
+            color: #4c2a0a;
+            padding: 12px 25px;
+            border: 2px solid #800000;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.2s;
+            font-family: 'Tiro Devanagari Hindi', serif;
+        }
+
+        button:hover {
+            background-color: #e68a2e;
+            transform: scale(1.05);
+        }
+
+        #fallbackLink {
+            margin-top: 20px;
+            font-weight: bold;
+            word-wrap: break-word;
+            background-color: #fff3e0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Firecracker/Sparkle Effect */
+        #sparkle-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            overflow: hidden;
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #ffd700;
+            border-radius: 50%;
+            opacity: 0;
+            animation: sparkle-fall 3s linear forwards;
+        }
+
+        @keyframes sparkle-fall {
+            0% {
+                opacity: 1;
+                transform: translateY(-10vh) rotate(0deg);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(110vh) rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="sparkle-container"></div>
+
+    <!-- Top Ad Placeholder -->
+    <div class="ad-container" id="ad-container-top">
+        <script type="text/javascript">
+	atOptions = {
+		'key' : '460396ce9a8575653843ca183bf62820',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/460396ce9a8575653843ca183bf62820/invoke.js"></script>
+       
+    </div>
+
+    <div class="container" id="main-content">
+        <img src="original.gif" alt="Navratri Animation" class="main-gif">
+        <h1>शुभ नवरात्रि!</h1>
+        <p>अपना नाम लिखें और शुभकामनाएं भेजें:</p>
+        <input type="text" id="nameInput" placeholder="यहाँ अपना नाम टाइप करें">
+        <button onclick="shareWish('nameInput', 'fallbackLink')">शेयर बटन दबाएं</button>
+        <p id="fallbackLink"></p>
+    </div>
+
+    <div class="container hidden" id="greeting-message">
+        <img src="original.gif" alt="Navratri Animation" class="main-gif">
+        <h1 id="greetingText"></h1>
+        <p>आप भी अपनी शुभकामनाएं भेजना चाहते हैं? तो नीचे अपना नाम लिखें:</p>
+        <input type="text" id="nameInput2" placeholder="यहाँ अपना नाम टाइप करें">
+        <button onclick="shareWish('nameInput2', 'fallbackLink2')">शेयर बटन दबाएं</button>
+        <p id="fallbackLink2"></p>
+    </div>
+
+    <!-- Bottom Ad Placeholder -->
+    <div class="ad-container" id="ad-container-bottom">
+      
+       <script type="text/javascript">
+	atOptions = {
+		'key' : '460396ce9a8575653843ca183bf62820',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/460396ce9a8575653843ca183bf62820/invoke.js"></script>
+    </div>
+
+    <script>
+        async function shareWish(inputId, fallbackId) {
+            const name = document.getElementById(inputId).value;
+            const fallbackElement = document.getElementById(fallbackId);
+            
+            if (name.trim() === '') {
+                alert('कृपया अपना नाम दर्ज करें।');
+                return;
+            }
+
+            const url = window.location.href.split('?')[0] + '?name=' + encodeURIComponent(name);
+            const shareText = `${name} की ओर से आपको नवरात्रि की हार्दिक शुभकामनाएं! 🙏\n\nनीचे दिए गए लिंक पर क्लिक करें:`;
+
+            // Check if Web Share API is supported
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'नवरात्रि की शुभकामनाएं',
+                        text: shareText,
+                        url: url,
+                    });
+                    fallbackElement.innerHTML = "सफलतापूर्वक शेयर किया गया!";
+                } catch (error) {
+                    console.log('शेयर रद्द किया गया:', error);
+                    fallbackElement.innerHTML = "शेयर रद्द कर दिया गया।";
+                }
+            } else {
+                // Fallback for browsers that don't support Web Share API (like desktop)
+                const whatsappMessage = `${encodeURIComponent(shareText)}\n${url}`;
+                const whatsappLink = `https://api.whatsapp.com/send?text=${whatsappMessage}`;
+                fallbackElement.innerHTML = `आपका ब्राउज़र ऑटोमेटिक शेयरिंग सपोर्ट नहीं करता। <a href="${whatsappLink}" target="_blank">व्हाट्सएप पर शेयर करें</a>`;
+            }
+        }
+        
+        // Firecracker Effect Function
+        function createSparkles() {
+            const container = document.getElementById('sparkle-container');
+            if (!container) return;
+            // Clear old sparkles before adding new ones
+            container.innerHTML = '';
+            for (let i = 0; i < 50; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                
+                sparkle.style.left = Math.random() * 100 + 'vw';
+                sparkle.style.top = Math.random() * 100 + 'vh';
+                sparkle.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                sparkle.style.animationDelay = Math.random() * 3 + 's';
+                
+                container.appendChild(sparkle);
+            }
+        }
+
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const sender = urlParams.get('name');
+            if (sender) {
+                document.getElementById('main-content').classList.add('hidden');
+                document.getElementById('greeting-message').classList.remove('hidden');
+                document.getElementById('greetingText').innerText = `Happy Navratri from ${sender}`;
+                // Trigger the firecracker effect
+                createSparkles();
+            }
+        };
+    </script>
+
+</body>
+</html>
